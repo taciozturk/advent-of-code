@@ -2,17 +2,13 @@
 struct aoc {
     static func main() {
         var reader = Reader()
-        var data = reader.readLinesInt(year: 2026, day: 1, puzzle: .test)
-        var answer = Day_1.first(data)
-        print(answer)
-        answer = Day_1.second(data)
-        print(answer)
+        let d = Day_2()
+        reader.readLines(year: 2026, day: 2, puzzle: .test).forEach({ data in 
+            print(d.first(program: data))
+        })
 
-        data = reader.readLinesInt(year: 2026, day: 1, puzzle: .question)
-        answer = Day_1.first(data)
-        print(answer)
-        answer = Day_1.second(data)
-        print(answer)
-
+        let p = reader.read(year: 2026, day: 2, puzzle: .question)
+        let a = d.first(program: p)
+        print(a)
     }
 }
