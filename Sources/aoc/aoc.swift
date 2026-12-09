@@ -1,6 +1,8 @@
 @main
 struct aoc {
     static func main() {
-        print("Hello, world!")
+        var reader = Reader()
+        let data = reader.readLinesInt(year: 2026, day: 1, puzzle: .first)
+        print(data)
     }
 }

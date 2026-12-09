@@ -10,6 +10,9 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .executableTarget(
             name: "aoc",
+            resources: [
+                .copy("Inputs") // Or .copy("data.txt")
+            ],
             swiftSettings: [
                 .enableUpcomingFeature("ApproachableConcurrency"),
             ],
